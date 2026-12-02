@@ -4,4 +4,4 @@ export {
   getLessonThread,
   renderThread,
 } from "./lib/thread.server";
-export type { ThreadComment, CommentAuthor } from "./lib/thread.server";
+export type { ThreadComment } from "./lib/thread.server";
